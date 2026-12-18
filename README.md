@@ -1,5 +1,19 @@
 <div align="center">
 
+🍇 **葡叶酱 · VineTurtle Studio**
+
+# VineTurtleStudio
+
+藤栖龟舍官方网站（纯静态站点）
+
+`静态网站` · `现役` · `HTML / CSS / JS`
+
+</div>
+
+---
+
+<div align="center">
+
 # 藤栖龟舍 · VineTurtleStudio 官网
 
 **工作室官方网站（纯静态，无构建步骤）**
