@@ -4,9 +4,9 @@
 
 # 藤栖龟舍 · VineTurtleStudio 官网
 
-**工作室官方网站（纯静态，无构建步骤）**
+**旧版工作室官网（已归档，仅存档）**
 
-`静态网站` · `现役` · `HTML / CSS / JS`
+`静态网站` · `已归档` · `HTML / CSS / JS`
 
 <a href="#-简体中文">简体中文</a> ·
 <a href="#-繁體中文">繁體中文</a> ·
@@ -14,6 +14,15 @@
 <a href="#-日本語">日本語</a>
 
 </div>
+
+---
+
+> [!WARNING]
+> **本仓库已归档。** 这是旧版官网静态页，不再维护。
+> 现行官网：<https://grapeleafi.top/> ｜ 源码：<https://github.com/VineTurtle/VineTurtle.github.io>
+>
+> **Archived.** This is the legacy static site and is no longer maintained.
+> Current site: <https://grapeleafi.top/> | Source: <https://github.com/VineTurtle/VineTurtle.github.io>
 
 ---
 
